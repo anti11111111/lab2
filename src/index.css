@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  transition: all 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Стили для светлой темы */
+.light-theme {
+  --primary: #004D98;
+  --secondary: #A50044;
+  --accent: #EDBB00;
+  --background: #f5f5f5;
+  --surface: #ffffff;
+  --text: #333333;
+  --text-secondary: #666666;
+  --border: #dddddd;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Стили для темной темы */
+.dark-theme {
+  --primary: #A50044;
+  --secondary: #004D98;
+  --accent: #EDBB00;
+  --background: #121212;
+  --surface: #1e1e1e;
+  --text: #ffffff;
+  --text-secondary: #cccccc;
+  --border: #333333;
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+.app {
+  background-color: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+}
+
+.card {
+  background-color: var(--surface);
+  border-radius: 10px;
+  box-shadow: 0 4px 6px var(--shadow);
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px var(--shadow);
+}
